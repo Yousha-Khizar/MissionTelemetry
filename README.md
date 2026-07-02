@@ -2,15 +2,15 @@
 
 Kleine Demo-Anwendung zur Weltraum-Telemetrie mit **WPF**:
 - Live-Simulation von Housekeeping-Daten (Spannung, Temperatur, SNR, Attitude).
-- Proximity/Radar-Ansicht mit **Velocity-Pfeilen**, CPA/TCPA-Schätzung.
+- Proximity/Radar-Ansicht mit **Velocity-Pfeilen**, CPA/TCPA-SchÃ¤tzung.
 - Alarmsystem mit **Ampel**, Warning/Alarm, **Latching** und **Ack**.
 
 ## Projekte
-- `MissionTelemetry.Core` – Domänenmodell, Simulation, Evaluator, AlarmManager, Proximity.
-- `MissionTelemetry.Wpf`  – WPF-UI (Radar, Telemetrie-Grid, Active Alarms, Star-Wars-Style).
-- (geplant) `MissionTelemetry.Api` – ASP.NET Core Web API.
+- `MissionTelemetry.Core` â€“ DomÃ¤nenmodell, Simulation, Evaluator, AlarmManager, Proximity.
+- `MissionTelemetry.Wpf`  â€“ WPF-UI (Radar, Telemetrie-Grid, Active Alarms, Star-Wars-Style).
+- (geplant) `MissionTelemetry.Api` â€“ ASP.NET Core Web API.
 
-## Geplante Erweiterungen (Projektwoche)
+## Geplante Erweiterungen 
 1. **ASP.NET Core Web API**
    - Endpoints:  
      - `GET /api/telemetry/latest?take=`  
@@ -22,7 +22,7 @@ Kleine Demo-Anwendung zur Weltraum-Telemetrie mit **WPF**:
 
 2. **Data-Driven AlarmEvaluator**
    - Limits/Hysterese/Persistenz aus `mission_dict.json` (JSON).
-   - Austauschbar über `IAlarmEvaluator`, UI unverändert.
+   - Austauschbar Ã¼ber `IAlarmEvaluator`, UI unverÃ¤ndert.
 
 3. **Persistenz via EF Core (SQLite)**
    - Tabellen: `TelemetryFrames`, `ProximitySnapshots`, `AlarmAudit`.
