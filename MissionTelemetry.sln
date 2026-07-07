@@ -20,6 +20,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MissionTelemetry.Api", "Mis
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MissionTelemetry.Persistence", "MissionTelemetry.Persistence\MissionTelemetry.Persistence.csproj", "{22AEE5EC-7A8D-4241-A5BA-EC4796667360}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MissionTelemetry.Assistant.Core", "MissionTelemetry.Assistant.Core\MissionTelemetry.Assistant.Core.csproj", "{CFFBFA1B-0AFC-47C8-A67B-9BFC792F993B}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -78,6 +80,18 @@ Global
 		{22AEE5EC-7A8D-4241-A5BA-EC4796667360}.Release|x64.Build.0 = Release|Any CPU
 		{22AEE5EC-7A8D-4241-A5BA-EC4796667360}.Release|x86.ActiveCfg = Release|Any CPU
 		{22AEE5EC-7A8D-4241-A5BA-EC4796667360}.Release|x86.Build.0 = Release|Any CPU
+		{CFFBFA1B-0AFC-47C8-A67B-9BFC792F993B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CFFBFA1B-0AFC-47C8-A67B-9BFC792F993B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CFFBFA1B-0AFC-47C8-A67B-9BFC792F993B}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{CFFBFA1B-0AFC-47C8-A67B-9BFC792F993B}.Debug|x64.Build.0 = Debug|Any CPU
+		{CFFBFA1B-0AFC-47C8-A67B-9BFC792F993B}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{CFFBFA1B-0AFC-47C8-A67B-9BFC792F993B}.Debug|x86.Build.0 = Debug|Any CPU
+		{CFFBFA1B-0AFC-47C8-A67B-9BFC792F993B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CFFBFA1B-0AFC-47C8-A67B-9BFC792F993B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CFFBFA1B-0AFC-47C8-A67B-9BFC792F993B}.Release|x64.ActiveCfg = Release|Any CPU
+		{CFFBFA1B-0AFC-47C8-A67B-9BFC792F993B}.Release|x64.Build.0 = Release|Any CPU
+		{CFFBFA1B-0AFC-47C8-A67B-9BFC792F993B}.Release|x86.ActiveCfg = Release|Any CPU
+		{CFFBFA1B-0AFC-47C8-A67B-9BFC792F993B}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
